@@ -38,4 +38,7 @@ func main() {
 
 	fmt.Println("My first Initial is ", myFirstInitial)
 	fmt.Println("My Last Initial is ", myLastinitial)
+
+	sayHello()
+
 }
