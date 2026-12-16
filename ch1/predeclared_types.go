@@ -21,4 +21,9 @@ func sayHello() {
 	fmt.Println(a + b)
 
 	fmt.Println("The value of c is ", c)
+
+	x, z := 30, 40
+
+	fmt.Println("The value of z is ", z)
+
 }
