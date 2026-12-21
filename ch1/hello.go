@@ -45,4 +45,6 @@ func main() {
 
 	test2()
 
+	practice_slices()
+
 }
