@@ -15,4 +15,10 @@ func test2() {
 
 	fmt.Println("The values in a sparse array are ", z)
 
+	var a = [...]int{12, 13, 14}
+
+	fmt.Println("The values in array a are ", a)
+
+	fmt.Println("The length of the array is ", len(a))
+
 }
