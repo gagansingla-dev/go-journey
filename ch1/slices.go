@@ -40,4 +40,14 @@ func practice_slices() {
 	fmt.Println("a:", a)
 	fmt.Println("b:", b)
 
+	s := make([]string, 0, 5)
+	s = append(s, "a", "b", "c", "d")
+	s1 := s[:2:2]
+	s2 := s[2:4:4]
+
+	fmt.Println("The value of slice s1 is ", s1)
+	fmt.Println("The capacity of s1 is ", cap(s1))
+	fmt.Println("The value of slice s2 is ", s2)
+	fmt.Println("The capacity of slice s2 is ", cap(s2))
+
 }
