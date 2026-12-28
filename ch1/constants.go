@@ -1,31 +1,17 @@
 package main
 
-import "fmt"
+const pi = 3.14
+const GRAVITY = 9.81
 
-const x = 10
+func constants() {
 
-const (
-	idKey   = "id"
-	nameKey = "name"
-)
+	const days int = 7
 
-const z = 20 * 10
+	const (
+		monday    = 1
+		tuesday   = 2
+		wednesday = 3
+		thursday  = 4
+	)
 
-var f = 20
-
-func test() {
-
-	var y int = x
-	var z float64 = x
-	var d byte = x
-
-	fmt.Println(y, z, d)
-
-	const g = 50
-
-	c := 10
-	c = 30
-	fmt.Println(c)
-
-	c = 40
 }

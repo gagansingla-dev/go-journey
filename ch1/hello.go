@@ -41,10 +41,10 @@ func main() {
 
 	sayHello()
 
-	test()
-
 	test2()
 
 	practice_slices()
+
+	constants()
 
 }
