@@ -47,4 +47,6 @@ func main() {
 
 	constants()
 
+	arithmetic_op()
+
 }
