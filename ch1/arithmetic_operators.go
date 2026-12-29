@@ -1,6 +1,9 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"math"
+)
 
 func arithmetic_op() {
 
@@ -34,7 +37,17 @@ func arithmetic_op() {
 	fmt.Println("The value of a string s is ", s)
 
 	// cannot use 256 as uint8 value in constant declaration(overflow)
-	const x uint8 = 256
+	const x = 256
 	fmt.Println("The value of x is ", x)
+
+	// integer overflow
+	maxInt := math.MaxInt64
+
+	fmt.Println(maxInt + 1)
+
+	// var smallFloat
+	var smallFloat float64 = 1.0e-323
+	smallFloat = smallFloat / math.MaxFloat64
+	fmt.Println(smallFloat)
 
 }
